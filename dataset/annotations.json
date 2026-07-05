@@ -1,0 +1,72 @@
+[
+    {
+        "image": "dataset/train/ship/img1.jpg",
+        "bbox": [
+            0.5,
+            0.5,
+            0.6,
+            0.4
+        ],
+        "class": 0
+    },
+    {
+        "image": "dataset/train/ship/img2.jpg",
+        "bbox": [
+            0.4,
+            0.6,
+            0.5,
+            0.3
+        ],
+        "class": 0
+    },
+    {
+        "image": "dataset/train/ship/img3.jpg",
+        "bbox": [
+            0.4,
+            0.6,
+            0.5,
+            0.3
+        ],
+        "class": 0
+    },
+    {
+        "image": "dataset/train/tank/img1.jpg",
+        "bbox": [
+            0.5,
+            0.5,
+            0.4,
+            0.3
+        ],
+        "class": 1
+    },
+    {
+        "image": "dataset/train/tank/img2.jpg",
+        "bbox": [
+            0.6,
+            0.55,
+            0.3,
+            0.25
+        ],
+        "class": 1
+    },
+    {
+        "image": "dataset/train/tank/img3.jpg",
+        "bbox": [
+            0.6,
+            0.55,
+            0.3,
+            0.25
+        ],
+        "class": 1
+    },
+    {
+        "image": "dataset/train/tank/img4.jpg",
+        "bbox": [
+            0.6,
+            0.55,
+            0.3,
+            0.25
+        ],
+        "class": 1
+    }
+]
